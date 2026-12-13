@@ -1,0 +1,981 @@
+{
+  "method": "map",
+  "seed": 2,
+  "score": 35.0,
+  "rule_hex": "636f756e747c327c31387c000101000000000101010000010100010000",
+  "evidence": {
+    "base": {
+      "seed": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "steps": 2,
+          "reason": "confirmed",
+          "side": 38,
+          "locations": [
+            [
+              16,
+              16
+            ],
+            [
+              16,
+              20
+            ],
+            [
+              20,
+              16
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "selected": [
+            16,
+            16
+          ],
+          "child": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "removed_per_arm": 4,
+          "checks": {
+            "both_match": true,
+            "parent_removed_empty": true,
+            "control_removed_match": true
+          },
+          "specific": true,
+          "final_population": 16
+        },
+        {
+          "steps": 2,
+          "reason": "confirmed",
+          "side": 38,
+          "locations": [
+            [
+              16,
+              16
+            ],
+            [
+              16,
+              20
+            ],
+            [
+              20,
+              16
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "selected": [
+            16,
+            16
+          ],
+          "child": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "removed_per_arm": 4,
+          "checks": {
+            "both_match": true,
+            "parent_removed_empty": true,
+            "control_removed_match": true
+          },
+          "specific": true,
+          "final_population": 16
+        },
+        {
+          "steps": 2,
+          "reason": "confirmed",
+          "side": 38,
+          "locations": [
+            [
+              16,
+              16
+            ],
+            [
+              16,
+              20
+            ],
+            [
+              20,
+              16
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "selected": [
+            16,
+            16
+          ],
+          "child": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "removed_per_arm": 4,
+          "checks": {
+            "both_match": true,
+            "parent_removed_empty": true,
+            "control_removed_match": true
+          },
+          "specific": true,
+          "final_population": 16
+        }
+      ],
+      "depth": 3,
+      "sustained": true,
+      "complete": true
+    },
+    "pairs": [
+      {
+        "mutant": {
+          "seed": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "events": [
+            {
+              "steps": 10,
+              "reason": "confirmed",
+              "side": 38,
+              "locations": [
+                [
+                  11,
+                  25
+                ],
+                [
+                  25,
+                  11
+                ],
+                [
+                  25,
+                  25
+                ]
+              ],
+              "selected": [
+                11,
+                25
+              ],
+              "child": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "removed_per_arm": 3,
+              "checks": {
+                "both_match": true,
+                "parent_removed_empty": true,
+                "control_removed_match": true
+              },
+              "specific": true,
+              "final_population": 188
+            },
+            {
+              "steps": 10,
+              "reason": "confirmed",
+              "side": 38,
+              "locations": [
+                [
+                  11,
+                  11
+                ],
+                [
+                  25,
+                  11
+                ],
+                [
+                  25,
+                  25
+                ]
+              ],
+              "selected": [
+                11,
+                11
+              ],
+              "child": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "removed_per_arm": 3,
+              "checks": {
+                "both_match": true,
+                "parent_removed_empty": true,
+                "control_removed_match": true
+              },
+              "specific": true,
+              "final_population": 188
+            },
+            {
+              "steps": 10,
+              "reason": "confirmed",
+              "side": 38,
+              "locations": [
+                [
+                  11,
+                  25
+                ],
+                [
+                  25,
+                  11
+                ],
+                [
+                  25,
+                  25
+                ]
+              ],
+              "selected": [
+                11,
+                25
+              ],
+              "child": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "removed_per_arm": 3,
+              "checks": {
+                "both_match": true,
+                "parent_removed_empty": true,
+                "control_removed_match": true
+              },
+              "specific": true,
+              "final_population": 188
+            }
+          ],
+          "depth": 3,
+          "sustained": true,
+          "complete": true
+        },
+        "reference_specific": [
+          true,
+          true,
+          true
+        ],
+        "retained": true
+      }
+    ],
+    "retained": 1,
+    "retention_rate": 1.0
+  },
+  "history": [
+    {
+      "digest": "8d29989a50f8107c",
+      "niche": [
+        3,
+        2,
+        5
+      ],
+      "score": 30,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 606480
+    },
+    {
+      "digest": "4fe93e1be33ab315",
+      "niche": [
+        3,
+        2,
+        5
+      ],
+      "score": 35.0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 1031016
+    },
+    {
+      "digest": "f6b1cdd3240fe11d",
+      "niche": [
+        0,
+        16,
+        9
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 1054120
+    },
+    {
+      "digest": "1a26f4cbbda58a0d",
+      "niche": [
+        3,
+        2,
+        5
+      ],
+      "score": 30,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 1198520
+    },
+    {
+      "digest": "0e798be7efff807a",
+      "niche": [
+        0,
+        1,
+        0
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 1199964
+    },
+    {
+      "digest": "f03cda37e141eba7",
+      "niche": [
+        0,
+        16,
+        3
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 1223068
+    },
+    {
+      "digest": "3974d3186ad66977",
+      "niche": [
+        3,
+        2,
+        5
+      ],
+      "score": 30,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 1367468
+    },
+    {
+      "digest": "3706343f851929f8",
+      "niche": [
+        0,
+        16,
+        10
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 1390572
+    },
+    {
+      "digest": "92113ed9d09b0f35",
+      "niche": [
+        0,
+        16,
+        3
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 1413676
+    },
+    {
+      "digest": "f921a8609dfc6d8c",
+      "niche": [
+        3,
+        15,
+        9
+      ],
+      "score": 30,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 2346500
+    },
+    {
+      "digest": "98e46a13a09f77e0",
+      "niche": [
+        0,
+        16,
+        10
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 2369604
+    },
+    {
+      "digest": "c2d381e53879a575",
+      "niche": [
+        3,
+        8,
+        7
+      ],
+      "score": 30,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 2915436
+    },
+    {
+      "digest": "b19300daffc3a352",
+      "niche": [
+        0,
+        1,
+        0
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 2916880
+    },
+    {
+      "digest": "9a0e6f24e4bddf42",
+      "niche": [
+        0,
+        16,
+        9
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 2939984
+    },
+    {
+      "digest": "2a5a9329ae4842af",
+      "niche": [
+        3,
+        8,
+        7
+      ],
+      "score": 30,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 3485816
+    },
+    {
+      "digest": "a160cfd758fa159b",
+      "niche": [
+        0,
+        1,
+        0
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 3487260
+    },
+    {
+      "digest": "a3861b9928e499f0",
+      "niche": [
+        3,
+        8,
+        8
+      ],
+      "score": 30,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 4033092
+    },
+    {
+      "digest": "d7fce24b0c5e2d86",
+      "niche": [
+        3,
+        2,
+        5
+      ],
+      "score": 35.0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 4487952
+    },
+    {
+      "digest": "e40ec5b96fa913f1",
+      "niche": [
+        3,
+        2,
+        5
+      ],
+      "score": 35.0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 4851840
+    },
+    {
+      "digest": "689f4f7ca97ce761",
+      "niche": [
+        0,
+        16,
+        9
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 4874944
+    },
+    {
+      "digest": "5395d0fbe64002ad",
+      "niche": [
+        0,
+        16,
+        8
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 4898048
+    },
+    {
+      "digest": "7c5977b03de8dacf",
+      "niche": [
+        0,
+        16,
+        9
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 4921152
+    },
+    {
+      "digest": "58b1a001036364f2",
+      "niche": [
+        0,
+        16,
+        6
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 4944256
+    },
+    {
+      "digest": "49a39c370e041b3a",
+      "niche": [
+        0,
+        16,
+        6
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 4967360
+    },
+    {
+      "digest": "6d906d25aae637d3",
+      "niche": [
+        3,
+        9,
+        7
+      ],
+      "score": 35.0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 5998376
+    },
+    {
+      "digest": "1058a37eca48b277",
+      "niche": [
+        3,
+        12,
+        7
+      ],
+      "score": 35.0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 6847448
+    },
+    {
+      "digest": "25867c504e783c2e",
+      "niche": [
+        0,
+        16,
+        9
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 6870552
+    },
+    {
+      "digest": "4c13a5ec64db6c0d",
+      "niche": [
+        3,
+        4,
+        5
+      ],
+      "score": 30,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 7537680
+    },
+    {
+      "digest": "98f5832a5898612a",
+      "niche": [
+        0,
+        16,
+        3
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 7560784
+    },
+    {
+      "digest": "20fda55e3434d43f",
+      "niche": [
+        0,
+        16,
+        3
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 7583888
+    },
+    {
+      "digest": "60b81e4f10a45919",
+      "niche": [
+        3,
+        8,
+        8
+      ],
+      "score": 30,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 8493608
+    },
+    {
+      "digest": "d9eb075853c88cbe",
+      "niche": [
+        0,
+        1,
+        0
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 8495052
+    },
+    {
+      "digest": "9cf6113f16732572",
+      "niche": [
+        0,
+        16,
+        3
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 8518156
+    },
+    {
+      "digest": "966e1afcd7c4a893",
+      "niche": [
+        0,
+        1,
+        0
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 8519600
+    },
+    {
+      "digest": "7ae91116301f56a9",
+      "niche": [
+        0,
+        16,
+        9
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 8542704
+    },
+    {
+      "digest": "1860559e64bbb000",
+      "niche": [
+        3,
+        12,
+        9
+      ],
+      "score": 30,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 9331128
+    },
+    {
+      "digest": "982a3928830d0061",
+      "niche": [
+        0,
+        16,
+        9
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 9354232
+    },
+    {
+      "digest": "d2255bdbc5e2599e",
+      "niche": [
+        3,
+        2,
+        5
+      ],
+      "score": 30,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 9498632
+    },
+    {
+      "digest": "99e2b081779dd617",
+      "niche": [
+        0,
+        16,
+        9
+      ],
+      "score": 0,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 9521736
+    },
+    {
+      "digest": "ac599c983b334c8e",
+      "niche": [
+        3,
+        8,
+        7
+      ],
+      "score": 30,
+      "prediction": null,
+      "disagreement": null,
+      "cell_updates": 10067568
+    }
+  ],
+  "archive": [
+    {
+      "niche": [
+        3,
+        2,
+        5
+      ],
+      "score": 35.0,
+      "rule_hex": "636f756e747c327c31387c000101000000000101010000010100010000"
+    },
+    {
+      "niche": [
+        0,
+        16,
+        9
+      ],
+      "score": 0,
+      "rule_hex": "636f756e747c327c31387c000101000000000100010000000100010100"
+    },
+    {
+      "niche": [
+        0,
+        1,
+        0
+      ],
+      "score": 0,
+      "rule_hex": "636f756e747c327c31387c000000000000000000000000000000000000"
+    },
+    {
+      "niche": [
+        0,
+        16,
+        3
+      ],
+      "score": 0,
+      "rule_hex": "636f756e747c327c31387c000000000000000000000101010001010001"
+    },
+    {
+      "niche": [
+        0,
+        16,
+        10
+      ],
+      "score": 0,
+      "rule_hex": "636f756e747c327c31387c000101000100000101010100010101010000"
+    },
+    {
+      "niche": [
+        3,
+        15,
+        9
+      ],
+      "score": 30,
+      "rule_hex": "636f756e747c327c31387c000001010100000101010100010100010000"
+    },
+    {
+      "niche": [
+        3,
+        8,
+        7
+      ],
+      "score": 30,
+      "rule_hex": "636f756e747c327c31387c000101000001000100010000000100010000"
+    },
+    {
+      "niche": [
+        3,
+        8,
+        8
+      ],
+      "score": 30,
+      "rule_hex": "636f756e747c327c31387c000101000100000001010100000101010000"
+    },
+    {
+      "niche": [
+        0,
+        16,
+        8
+      ],
+      "score": 0,
+      "rule_hex": "636f756e747c327c31387c000001000001000100010001010000010000"
+    },
+    {
+      "niche": [
+        0,
+        16,
+        6
+      ],
+      "score": 0,
+      "rule_hex": "636f756e747c327c31387c000100000000000101010000000100010000"
+    },
+    {
+      "niche": [
+        3,
+        9,
+        7
+      ],
+      "score": 35.0,
+      "rule_hex": "636f756e747c327c31387c000100000100000000000001000001010101"
+    },
+    {
+      "niche": [
+        3,
+        12,
+        7
+      ],
+      "score": 35.0,
+      "rule_hex": "636f756e747c327c31387c000001000001000101010001000000010000"
+    },
+    {
+      "niche": [
+        3,
+        4,
+        5
+      ],
+      "score": 30,
+      "rule_hex": "636f756e747c327c31387c000101000101010001000101010000010001"
+    },
+    {
+      "niche": [
+        3,
+        12,
+        9
+      ],
+      "score": 30,
+      "rule_hex": "636f756e747c327c31387c000101000000000101010000000101010100"
+    }
+  ],
+  "heldout": {
+    "pattern": "large",
+    "horizon": 32,
+    "generations": 4,
+    "evidence": {
+      "base": {
+        "seed": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "events": [
+          {
+            "reason": "no double copy",
+            "steps": 32,
+            "final_population": 1888
+          }
+        ],
+        "depth": 0,
+        "sustained": false,
+        "complete": false
+      },
+      "pairs": [],
+      "retained": 0,
+      "retention_rate": null
+    },
+    "budget": {
+      "evaluations": 1,
+      "rollouts": 1,
+      "cell_updates": 161312,
+      "steps": 32,
+      "wall_time": 0.0133
+    }
+  },
+  "protocol": "exact-copy-v1",
+  "digest": "4fe93e1be33ab315",
+  "pattern": "block",
+  "horizon": 16,
+  "generations": 3,
+  "budget": {
+    "evaluations": 40,
+    "rollouts": 591,
+    "cell_updates": 10067568,
+    "steps": 4137,
+    "wall_time": 1.0519
+  },
+  "elapsed": 1.2075799000001552
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "seed": 0,
+    "file": "43084291bab8f771_0.json",
+    "types": 4,
+    "branches": 121,
+    "rooted_branches": 81,
+    "max_depth": 8,
+    "transmitted_events": 4,
+    "suppression": 2,
+    "facilitation": 25,
+    "faithful_depth": 1,
+    "paired_sites": 88,
+    "paired_delta": 3,
+    "truncated": false
+  },
+  {
+    "seed": 1,
+    "file": "43084291bab8f771_1.json",
+    "types": 3,
+    "branches": 471,
+    "rooted_branches": 276,
+    "max_depth": 11,
+    "transmitted_events": 80,
+    "suppression": 62,
+    "facilitation": 129,
+    "faithful_depth": 5,
+    "paired_sites": 344,
+    "paired_delta": 8,
+    "truncated": false
+  },
+  {
+    "seed": 2,
+    "file": "43084291bab8f771_2.json",
+    "types": 3,
+    "branches": 168,
+    "rooted_branches": 107,
+    "max_depth": 7,
+    "transmitted_events": 0,
+    "suppression": 3,
+    "facilitation": 23,
+    "faithful_depth": 0,
+    "paired_sites": 116,
+    "paired_delta": -1,
+    "truncated": false
+  }
+]

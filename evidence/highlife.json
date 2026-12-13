@@ -1,0 +1,486 @@
+{
+  "rule_hex": "636f756e747c327c31387c000000010000010000000001010000000000",
+  "evidence": {
+    "base": {
+      "seed": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "events": [
+        {
+          "steps": 12,
+          "reason": "confirmed",
+          "side": 41,
+          "locations": [
+            [
+              16,
+              16
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "selected": [
+            16,
+            16
+          ],
+          "child": [
+            [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "removed_per_arm": 12,
+          "checks": {
+            "both_match": true,
+            "parent_removed_empty": true,
+            "control_removed_match": true
+          },
+          "specific": true,
+          "final_population": 24
+        },
+        {
+          "steps": 12,
+          "reason": "confirmed",
+          "side": 41,
+          "locations": [
+            [
+              16,
+              16
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "selected": [
+            16,
+            16
+          ],
+          "child": [
+            [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "removed_per_arm": 12,
+          "checks": {
+            "both_match": true,
+            "parent_removed_empty": true,
+            "control_removed_match": true
+          },
+          "specific": true,
+          "final_population": 24
+        },
+        {
+          "steps": 12,
+          "reason": "confirmed",
+          "side": 41,
+          "locations": [
+            [
+              16,
+              16
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "selected": [
+            16,
+            16
+          ],
+          "child": [
+            [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "removed_per_arm": 12,
+          "checks": {
+            "both_match": true,
+            "parent_removed_empty": true,
+            "control_removed_match": true
+          },
+          "specific": true,
+          "final_population": 24
+        }
+      ],
+      "depth": 3,
+      "sustained": true,
+      "complete": true
+    },
+    "pairs": [
+      {
+        "mutant": {
+          "seed": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "events": [
+            {
+              "reason": "no double copy",
+              "steps": 16,
+              "final_population": 36
+            }
+          ],
+          "depth": 0,
+          "sustained": false,
+          "complete": false
+        },
+        "reference_specific": [
+          true,
+          true,
+          true
+        ],
+        "retained": false
+      },
+      {
+        "mutant": {
+          "seed": [
+            [
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "events": [
+            {
+              "reason": "no double copy",
+              "steps": 16,
+              "final_population": 19
+            }
+          ],
+          "depth": 0,
+          "sustained": false,
+          "complete": false
+        },
+        "reference_specific": [
+          true,
+          true,
+          true
+        ],
+        "retained": false
+      },
+      {
+        "mutant": {
+          "seed": [
+            [
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "events": [
+            {
+              "reason": "no double copy",
+              "steps": 16,
+              "final_population": 8
+            }
+          ],
+          "depth": 0,
+          "sustained": false,
+          "complete": false
+        },
+        "reference_specific": [
+          true,
+          true,
+          true
+        ],
+        "retained": false
+      },
+      {
+        "mutant": {
+          "seed": [
+            [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "events": [
+            {
+              "reason": "no double copy",
+              "steps": 16,
+              "final_population": 22
+            }
+          ],
+          "depth": 0,
+          "sustained": false,
+          "complete": false
+        },
+        "reference_specific": [
+          true,
+          true,
+          true
+        ],
+        "retained": false
+      }
+    ],
+    "retained": 0,
+    "retention_rate": 0.0
+  },
+  "protocol": "exact-copy-v1",
+  "digest": "d84ee7198f152c14",
+  "pattern": "highlife",
+  "horizon": 16,
+  "generations": 3,
+  "budget": {
+    "evaluations": 1,
+    "rollouts": 64,
+    "cell_updates": 2225644,
+    "steps": 784,
+    "wall_time": 0.7057
+  },
+  "elapsed": 0.7773892999998679
+}

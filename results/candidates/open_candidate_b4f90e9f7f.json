@@ -1,0 +1,135 @@
+{
+  "label": "count/s3/b4f90e9f7f",
+  "n_states": 3,
+  "rule_hex": "636f756e747c337c3234337c000002000100020000010001020000000100000000000100020000020000000100000002000001020002000000020200000000000002000000010202000000000000000000000000000000000000000200000000020000000100000000000000000001000000000100010000010002000001000200000000010101020000000200000000000000020200000100020200000000000000000000000000000100010001010200000200020000000000000100020000010000010002010000000200000000000000020001010000000000020000000100000000000000000000020200000200000000020000000000020002000000",
+  "found_by": "novelty search, 240 exact evals, seed 5, 24x24 square, 3 states",
+  "default_horizon12": {
+    "score": 37.70674001706972,
+    "depth": 3,
+    "variation": 0.6093663771947225,
+    "novelty": 1.0,
+    "open_ended": true,
+    "generations": [
+      {
+        "generation": 0,
+        "t0": 0,
+        "t1": 12,
+        "parent_size": 4,
+        "child_size": 2,
+        "parent_similarity": 1.0,
+        "causal_effect": 0.8,
+        "ablate_presence": 0.2,
+        "control_presence": 1.0,
+        "parent_present": true,
+        "child_centroid": [
+          4.5,
+          18.5
+        ],
+        "parent_centroid": [
+          11.5,
+          11.5
+        ],
+        "child_signature": "((-0.5, -0.5, 2), (0.5, 0.5, 2))",
+        "parent_descriptor": [
+          0.0034722222480922937,
+          1.0,
+          1.0,
+          0.5,
+          0.7071067690849304,
+          0.0,
+          1.4142135381698608,
+          0.0,
+          1.0
+        ],
+        "child_descriptor": [
+          0.0034722222480922937,
+          1.0,
+          1.0,
+          0.5,
+          0.7071067690849304,
+          0.0,
+          1.4142135381698608,
+          0.0,
+          1.0
+        ],
+        "n_matched_offspring": 5,
+        "confirmed": true,
+        "mutated_cells": 0,
+        "reason": "confirmed"
+      },
+      {
+        "generation": 1,
+        "t0": 12,
+        "t1": 24,
+        "parent_size": 2,
+        "child_size": 2,
+        "parent_similarity": 1.0,
+        "causal_effect": 0.8,
+        "ablate_presence": 0.2,
+        "control_presence": 1.0,
+        "parent_present": false,
+        "child_centroid": [
+          0.5,
+          9.5
+        ],
+        "parent_centroid": [
+          12.5,
+          12.5
+        ],
+        "child_signature": "((-0.5, -0.5, 2), (0.5, 0.5, 1))",
+        "parent_descriptor": [
+          0.0034722222480922937,
+          1.0,
+          1.0,
+          0.5,
+          0.7071067690849304,
+          0.0,
+          1.4142135381698608,
+          0.0,
+          1.0
+        ],
+        "child_descriptor": [
+          0.0034722222480922937,
+          1.0,
+          1.0,
+          0.5,
+          0.7071067690849304,
+          0.0,
+          1.4142135381698608,
+          0.5,
+          0.5
+        ],
+        "n_matched_offspring": 2,
+        "confirmed": true,
+        "mutated_cells": 0,
+        "reason": "confirmed"
+      }
+    ]
+  },
+  "heldout_horizon12": [
+    {
+      "seed": 101,
+      "score": 26.777777777777775,
+      "depth": 2,
+      "variation": 0.5367753108342489,
+      "novelty": 1.0,
+      "open_ended": true
+    },
+    {
+      "seed": 202,
+      "score": 26.777777777777775,
+      "depth": 2,
+      "variation": 0.5367753108342489,
+      "novelty": 1.0,
+      "open_ended": true
+    }
+  ],
+  "horizon16_check": {
+    "score": 6.8999999999999995,
+    "depth": 1,
+    "variation": 0.0,
+    "novelty": 0.3333333333333333,
+    "open_ended": false
+  },
+  "caveat": "Candidate under the default horizon=12 protocol; horizon 16 removes the lineage. Not yet evidence of robust open-ended evolution."
+}

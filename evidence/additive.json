@@ -1,0 +1,430 @@
+{
+  "rule_hex": "636f756e747c337c3234337c000102000102000102020001020001020001010200010200010200000102000102000102020001020001020001010200010200010200000102000102000102020001020001020001010200010200010200000102000102000102020001020001020001010200010200010200000102000102000102020001020001020001010200010200010200000102000102000102020001020001020001010200010200010200000102000102000102020001020001020001010200010200010200000102000102000102020001020001020001010200010200010200000102000102000102020001020001020001010200010200010200",
+  "evidence": {
+    "base": {
+      "seed": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "steps": 3,
+          "reason": "confirmed",
+          "side": 38,
+          "locations": [
+            [
+              15,
+              15
+            ],
+            [
+              15,
+              18
+            ],
+            [
+              15,
+              21
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              18,
+              21
+            ],
+            [
+              21,
+              15
+            ],
+            [
+              21,
+              18
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "selected": [
+            15,
+            15
+          ],
+          "child": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "removed_per_arm": 4,
+          "checks": {
+            "both_match": true,
+            "parent_removed_empty": true,
+            "control_removed_match": true
+          },
+          "specific": true,
+          "final_population": 32
+        },
+        {
+          "steps": 3,
+          "reason": "confirmed",
+          "side": 38,
+          "locations": [
+            [
+              15,
+              15
+            ],
+            [
+              15,
+              18
+            ],
+            [
+              15,
+              21
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              18,
+              21
+            ],
+            [
+              21,
+              15
+            ],
+            [
+              21,
+              18
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "selected": [
+            15,
+            15
+          ],
+          "child": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "removed_per_arm": 4,
+          "checks": {
+            "both_match": true,
+            "parent_removed_empty": true,
+            "control_removed_match": true
+          },
+          "specific": true,
+          "final_population": 32
+        },
+        {
+          "steps": 3,
+          "reason": "confirmed",
+          "side": 38,
+          "locations": [
+            [
+              15,
+              15
+            ],
+            [
+              15,
+              18
+            ],
+            [
+              15,
+              21
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              18,
+              21
+            ],
+            [
+              21,
+              15
+            ],
+            [
+              21,
+              18
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "selected": [
+            15,
+            15
+          ],
+          "child": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "removed_per_arm": 4,
+          "checks": {
+            "both_match": true,
+            "parent_removed_empty": true,
+            "control_removed_match": true
+          },
+          "specific": true,
+          "final_population": 32
+        }
+      ],
+      "depth": 3,
+      "sustained": true,
+      "complete": true
+    },
+    "pairs": [
+      {
+        "mutant": {
+          "seed": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "events": [
+            {
+              "steps": 3,
+              "reason": "confirmed",
+              "side": 38,
+              "locations": [
+                [
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  18
+                ],
+                [
+                  15,
+                  21
+                ],
+                [
+                  18,
+                  15
+                ],
+                [
+                  18,
+                  21
+                ],
+                [
+                  21,
+                  15
+                ],
+                [
+                  21,
+                  18
+                ],
+                [
+                  21,
+                  21
+                ]
+              ],
+              "selected": [
+                15,
+                15
+              ],
+              "child": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "removed_per_arm": 4,
+              "checks": {
+                "both_match": true,
+                "parent_removed_empty": true,
+                "control_removed_match": true
+              },
+              "specific": true,
+              "final_population": 32
+            },
+            {
+              "steps": 3,
+              "reason": "confirmed",
+              "side": 38,
+              "locations": [
+                [
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  18
+                ],
+                [
+                  15,
+                  21
+                ],
+                [
+                  18,
+                  15
+                ],
+                [
+                  18,
+                  21
+                ],
+                [
+                  21,
+                  15
+                ],
+                [
+                  21,
+                  18
+                ],
+                [
+                  21,
+                  21
+                ]
+              ],
+              "selected": [
+                15,
+                15
+              ],
+              "child": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "removed_per_arm": 4,
+              "checks": {
+                "both_match": true,
+                "parent_removed_empty": true,
+                "control_removed_match": true
+              },
+              "specific": true,
+              "final_population": 32
+            },
+            {
+              "steps": 3,
+              "reason": "confirmed",
+              "side": 38,
+              "locations": [
+                [
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  18
+                ],
+                [
+                  15,
+                  21
+                ],
+                [
+                  18,
+                  15
+                ],
+                [
+                  18,
+                  21
+                ],
+                [
+                  21,
+                  15
+                ],
+                [
+                  21,
+                  18
+                ],
+                [
+                  21,
+                  21
+                ]
+              ],
+              "selected": [
+                15,
+                15
+              ],
+              "child": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "removed_per_arm": 4,
+              "checks": {
+                "both_match": true,
+                "parent_removed_empty": true,
+                "control_removed_match": true
+              },
+              "specific": true,
+              "final_population": 32
+            }
+          ],
+          "depth": 3,
+          "sustained": true,
+          "complete": true
+        },
+        "reference_specific": [
+          true,
+          true,
+          true
+        ],
+        "retained": true
+      }
+    ],
+    "retained": 1,
+    "retention_rate": 1.0
+  },
+  "protocol": "exact-copy-v1",
+  "digest": "43084291bab8f771",
+  "pattern": "block",
+  "horizon": 16,
+  "generations": 3,
+  "budget": {
+    "evaluations": 1,
+    "rollouts": 36,
+    "cell_updates": 272916,
+    "steps": 108,
+    "wall_time": 0.2395
+  },
+  "elapsed": 0.3480575000000954
+}
