@@ -143,3 +143,7 @@ python -m oee search --method novelty --n-states 3 --budget 40 --save runs/legac
 - [Gaier, Asteroth and Mouret on surrogate-assisted illumination](https://arxiv.org/abs/1806.05865)
   motivates using a learned model to allocate evaluations across a diverse
   archive. The tree ensemble here is a project-specific implementation.
+
+## License
+
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
